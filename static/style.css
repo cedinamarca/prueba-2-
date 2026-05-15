@@ -1,1 +1,29 @@
-body {background: lightsteelblue;}
+body{
+    background-color: #1e1e2f;
+    font-family: Arial;
+    color: white;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.contenedor{
+    background-color: #292943;
+    width: 500px;
+    margin: auto;
+    padding: 40px;
+    border-radius: 15px;
+}
+
+h1{
+    color: cyan;
+}
+
+h2{
+    color: orange;
+}
+
+.ip{
+    margin-top: 20px;
+    font-size: 20px;
+    color: lightgreen;
+}body {background: lightsteelblue;}
